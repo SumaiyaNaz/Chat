@@ -1,0 +1,23 @@
+div {
+    background-color: rgb(223, 190, 255);
+    min-height: 100vh;   
+    padding: 20px;       
+    border-radius: 10px; 
+}
+
+h1 {
+    text-align: center;
+    text-decoration: underline double rgb(204, 131, 62);
+    margin-bottom: 20px;
+}
+
+input {
+    border-radius: 8px;
+    border: 1px solid #999;
+    padding: 8px 12px;   
+    width: 100%;     
+    box-sizing: border-box;
+}
+ul{
+    padding: 30px;
+}
